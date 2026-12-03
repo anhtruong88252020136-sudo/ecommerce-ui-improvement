@@ -8,6 +8,8 @@
   <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
+  <div class="sparkle-layer" aria-hidden="true"></div>
+
   <header class="site-header">
     <div class="container header-content">
       <a class="brand" href="#top" aria-label="Lab 04 CSS cơ bản - đầu trang">
@@ -165,5 +167,33 @@
       <p>Lab 04 · CSS cơ bản <span aria-hidden="true">—</span> Trương Thị Trâm Anh</p>
     </div>
   </footer>
+
+  <script>
+    const sparkleLayer = document.querySelector(".sparkle-layer");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const sparkleCount = reducedMotion ? 18 : 48;
+    const sparkleColumns = reducedMotion ? 6 : 8;
+    const sparkleRows = Math.ceil(sparkleCount / sparkleColumns);
+    const sparkleColors = ["#9a6700", "#2563eb", "#7e22ce"];
+
+    for (let i = 0; i < sparkleCount; i += 1) {
+      const sparkle = document.createElement("span");
+      const duration = 3 + Math.random() * 4;
+      const column = i % sparkleColumns;
+      const row = Math.floor(i / sparkleColumns);
+
+      sparkle.className = "sparkle";
+      sparkle.style.setProperty("--sparkle-x", `${((column + Math.random()) / sparkleColumns) * 100}%`);
+      sparkle.style.setProperty("--sparkle-y", `${((row + Math.random()) / sparkleRows) * 100}%`);
+      sparkle.style.setProperty("--sparkle-size", `${7 + Math.random() * 9}px`);
+      sparkle.style.setProperty("--sparkle-duration", `${duration}s`);
+      sparkle.style.setProperty("--sparkle-delay", `${-Math.random() * duration}s`);
+      sparkle.style.setProperty(
+        "--sparkle-color",
+        sparkleColors[Math.floor(Math.random() * sparkleColors.length)]
+      );
+      sparkleLayer.appendChild(sparkle);
+    }
+  </script>
 </body>
 </html>

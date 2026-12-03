@@ -20,10 +20,67 @@ html {
 
 body {
   margin: 0;
+  position: relative;
+  overflow-x: hidden;
   color: var(--ink);
   background: var(--canvas);
   font-family: Arial, Helvetica, sans-serif;
   line-height: 1.6;
+}
+
+.sparkle-layer {
+  position: fixed;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+body > :not(.sparkle-layer) {
+  position: relative;
+  z-index: 1;
+}
+
+.sparkle {
+  position: absolute;
+  top: var(--sparkle-y);
+  left: var(--sparkle-x);
+  color: var(--sparkle-color);
+  font-size: var(--sparkle-size);
+  line-height: 1;
+  opacity: 0.65;
+  animation: sparkle-twinkle var(--sparkle-duration) ease-in-out var(--sparkle-delay) infinite;
+}
+
+.sparkle::before {
+  content: "";
+  display: block;
+  width: 1em;
+  height: 1em;
+  background: currentColor;
+  clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%);
+  filter: drop-shadow(0 0 2px currentColor);
+}
+
+/* Đổi keyframe này để điều chỉnh nhịp và mức độ lấp lánh. */
+@keyframes sparkle-twinkle {
+  0%,
+  100% {
+    opacity: 0.5;
+    transform: scale(0.55) rotate(0deg);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.2) rotate(28deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sparkle {
+    opacity: 0.7;
+    animation: none;
+  }
 }
 
 a {
