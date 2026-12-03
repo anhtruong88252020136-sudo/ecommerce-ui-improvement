@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exercise 4.7 - Contextual Selectors</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <h1>Exercise 4.7 - Contextual Selectors</h1>
+
+    <section class="descendant-demo">
+      <h2>Bộ chọn hậu duệ</h2>
+      <div>
+        <p>Đoạn văn nằm trong phần tử con.</p>
+        <div>
+          <p>Đoạn văn lồng sâu hơn nhưng vẫn là hậu duệ.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="child-demo">
+      <h2>Bộ chọn con trực tiếp</h2>
+      <ul>
+        <li>Phần tử li là con trực tiếp của ul.</li>
+        <li>
+          Phần tử li trực tiếp khác
+          <ul>
+            <li>Phần tử li lồng bên trong, không phải con trực tiếp của ul ngoài.</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section class="sibling-demo">
+      <h2>Bộ chọn các phần tử cùng cấp</h2>
+      <p>Đoạn này đứng ngay sau tiêu đề.</p>
+      <p>Đoạn này cũng cùng cấp nhưng không liền kề tiêu đề.</p>
+    </section>
+  </main>
+</body>
+</html>

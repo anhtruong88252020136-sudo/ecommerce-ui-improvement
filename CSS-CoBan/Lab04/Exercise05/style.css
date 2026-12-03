@@ -1,0 +1,31 @@
+/* [required] chọn phần tử có thuộc tính required; [type="email"] khớp chính xác. */
+input[required] {
+  border: 2px solid #dc2626;
+}
+
+input[type="email"] {
+  background-color: #fef2f2;
+}
+
+/* ^= khớp tiền tố, $= khớp hậu tố, *= khớp chuỗi con. */
+a[href^="https"] {
+  color: #1d4ed8;
+}
+
+[data-file$=".pdf"] {
+  color: #b91c1c;
+}
+
+[data-topic*="css"] {
+  color: #15803d;
+}
+
+/* ~= khớp một token; |= khớp giá trị hoặc tiền tố theo sau bởi dấu gạch nối. */
+[class~="notice"] {
+  padding: 8px;
+  background-color: #fef3c7;
+}
+
+[lang|="en"] {
+  font-style: italic;
+}

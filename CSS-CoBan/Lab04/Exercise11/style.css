@@ -1,0 +1,44 @@
+/* Đặt cỡ chữ gốc để giá trị rem dễ so sánh. */
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  color: #1f2937;
+  background-color: #f3f4f6;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+.size-px {
+  font-size: 20px;
+}
+
+.size-rem {
+  font-size: 1.25rem;
+}
+
+.relative-example {
+  margin-top: 24px;
+  padding: 16px;
+  font-size: 20px;
+  background-color: #dbeafe;
+}
+
+/* em và % được tính tương đối theo cỡ chữ của phần tử cha. */
+.size-em {
+  font-size: 1.2em;
+}
+
+.size-percent {
+  font-size: 125%;
+}

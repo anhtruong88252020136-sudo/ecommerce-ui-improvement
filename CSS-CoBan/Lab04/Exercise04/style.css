@@ -1,0 +1,18 @@
+/* Selector phần tử áp dụng cho mọi h1. */
+h1 {
+  color: #166534;
+}
+
+/* Selector class có thể áp dụng cho nhiều phần tử. */
+.highlight {
+  padding: 8px;
+  color: #1d4ed8;
+  background-color: #dbeafe;
+}
+
+/* Selector id nhắm đến một phần tử có id duy nhất. */
+#unique-message {
+  padding: 8px;
+  color: #9a3412;
+  background-color: #ffedd5;
+}

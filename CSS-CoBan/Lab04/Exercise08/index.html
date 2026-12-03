@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exercise 4.8 - CSS Cascade</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <h1>Exercise 4.8 - CSS Cascade</h1>
+    <p>Đoạn thường: quy tắc p khai báo sau cùng được áp dụng.</p>
+    <p class="demo">Đoạn có class: quy tắc class thắng selector p.</p>
+    <p class="demo" id="featured">
+      Đoạn có id: selector id thắng các quy tắc phần tử và class.
+    </p>
+    <p class="demo" style="color: #7c2d12;">
+      Đoạn này dùng inline style nên màu chữ ghi đè các quy tắc CSS thông thường.
+    </p>
+  </main>
+</body>
+</html>

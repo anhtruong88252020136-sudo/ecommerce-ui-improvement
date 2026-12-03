@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  padding: 24px;
+  color: #1f2937;
+  background-color: #f9fafb;
+  font-family: Arial, sans-serif;
+}
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav a {
+  display: block;
+  padding: 10px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+/* Đặt trạng thái theo thứ tự để các trạng thái tương tác được áp dụng đúng. */
+.site-nav a:link {
+  color: #1d4ed8;
+  background-color: #dbeafe;
+}
+
+.site-nav a:visited {
+  color: #6d28d9;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  color: #ffffff;
+  background-color: #1d4ed8;
+}
+
+.site-nav a:active {
+  color: #ffffff;
+  background-color: #1e3a8a;
+}
+
+main {
+  max-width: 720px;
+  margin-top: 24px;
+}
+
+section {
+  margin-bottom: 24px;
+  padding: 16px;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}
+
+section a:link {
+  color: #1d4ed8;
+}
+
+section a:visited {
+  color: #6d28d9;
+}
+
+section a:hover,
+section a:focus-visible {
+  color: #b91c1c;
+}
+
+section a:active {
+  color: #7f1d1d;
+}

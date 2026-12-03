@@ -1,0 +1,48 @@
+/* Reset khoảng cách mặc định và thống nhất cách tính kích thước hộp. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  color: #1f2937;
+  background-color: #f3f4f6;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 760px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+h1 {
+  margin-bottom: 12px;
+}
+
+.intro {
+  margin-bottom: 20px;
+}
+
+.box {
+  margin: 24px 0;
+  padding: 20px;
+  border: 3px solid #2563eb;
+  background-color: #ffffff;
+}
+
+.box h2 {
+  margin-bottom: 8px;
+}
+
+.box--accent {
+  border: 3px dashed #ea580c;
+  background-color: #fff7ed;
+}

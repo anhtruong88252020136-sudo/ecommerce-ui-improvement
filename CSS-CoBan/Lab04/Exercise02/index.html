@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exercise 4.2 - Embedded Style Sheets</title>
+  <style>
+    /* Quy tắc phần tử áp dụng trước cho mọi đoạn văn. */
+    p {
+      color: #b91c1c;
+      background-color: #fff7ed;
+      padding: 8px;
+    }
+
+    /* Class có độ ưu tiên cao hơn selector phần tử p. */
+    .cascade-demo {
+      color: #1d4ed8;
+    }
+
+    /* Quy tắc p khai báo sau vẫn không ghi đè được class. */
+    p {
+      color: #15803d;
+    }
+
+    /* Cùng selector .cascade-demo nên quy tắc khai báo sau sẽ thắng. */
+    .cascade-demo {
+      color: #6d28d9;
+    }
+  </style>
+</head>
+<body>
+  <h1>Exercise 4.2 - Embedded Style Sheets</h1>
+
+  <p>Đoạn văn này dùng màu xanh lá từ quy tắc p khai báo sau.</p>
+  <p class="cascade-demo">
+    Đoạn văn này có nền cam nhạt từ p và chữ tím từ quy tắc class.
+  </p>
+</body>
+</html>

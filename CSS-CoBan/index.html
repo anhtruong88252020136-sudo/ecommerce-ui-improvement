@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Trang giới thiệu và điều hướng bài thực hành Lab 04 - CSS cơ bản.">
+  <title>Lab 04 - CSS cơ bản | Trương Thị Trâm Anh</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="#top" aria-label="Lab 04 CSS cơ bản - đầu trang">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span>CSS cơ bản <small>LAB 04</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <a href="#thong-tin">Thông tin</a>
+        <a href="#bai-tap">Bài thực hành</a>
+        <a href="#kien-thuc">Kiến thức</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="intro-section" aria-labelledby="page-title">
+      <div class="intro-copy">
+        <p class="eyebrow">INF509027 <span aria-hidden="true">/</span> LAB 04</p>
+        <h1 id="page-title">Thực hành CSS cơ bản</h1>
+        <p class="intro-text">
+          Lab 04 là nơi tổng hợp các bài thực hành về cách dùng CSS để định dạng
+          giao diện, sắp xếp bố cục và tạo trải nghiệm dễ đọc, dễ sử dụng trên
+          website.
+        </p>
+        <a class="primary-button" href="#bai-tap">Xem các bài thực hành <span aria-hidden="true">↓</span></a>
+      </div>
+
+      <aside id="thong-tin" class="profile-card" aria-labelledby="profile-name">
+        <img
+          class="avatar"
+          src="./images/avatar-placeholder.svg"
+          alt="Ảnh đại diện placeholder của Trương Thị Trâm Anh">
+        <div class="profile-content">
+          <p class="eyebrow">Thông tin cá nhân</p>
+          <h2 id="profile-name">Trương Thị Trâm Anh</h2>
+          <dl class="profile-details">
+            <div>
+              <dt>Mã số sinh viên</dt>
+              <dd>88252020136</dd>
+            </div>
+            <div>
+              <dt>Lớp học phần</dt>
+              <dd>Phát triển ứng dụng thương mại điện tử (INF509027)</dd>
+            </div>
+          </dl>
+          <a
+            class="github-link"
+            href="https://github.com/anhtruong88252020136-sudo"
+            target="_blank"
+            rel="noopener noreferrer">
+            GitHub cá nhân <span aria-hidden="true">↗</span>
+          </a>
+          <p class="avatar-note">Có thể thay ảnh mẫu tại <code>images/avatar-placeholder.svg</code>.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section id="bai-tap" class="content-section" aria-labelledby="exercises-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">NỘI DUNG LAB</p>
+          <h2 id="exercises-title">Danh sách bài thực hành</h2>
+        </div>
+        <p>Chọn một bài để mở trang thực hành tương ứng.</p>
+      </div>
+
+      <div class="groups-grid">
+        <article class="exercise-group">
+          <div class="group-heading">
+            <span class="group-index">01</span>
+            <div>
+              <h3>Thiết lập CSS</h3>
+              <p>Exercise 4.1–4.3</p>
+            </div>
+          </div>
+          <ul class="exercise-list">
+            <li><a href="Lab04/Exercise01/index.html"><span>Exercise 4.1</span>Adding Styles</a></li>
+            <li><a href="Lab04/Exercise02/index.html"><span>Exercise 4.2</span>Embedded Style Sheets</a></li>
+            <li><a href="Lab04/Exercise03/index.html"><span>Exercise 4.3</span>External Style Sheets</a></li>
+          </ul>
+        </article>
+
+        <article class="exercise-group">
+          <div class="group-heading">
+            <span class="group-index">02</span>
+            <div>
+              <h3>CSS Selectors</h3>
+              <p>Exercise 4.4–4.7</p>
+            </div>
+          </div>
+          <ul class="exercise-list">
+            <li><a href="Lab04/Exercise04/index.html"><span>Exercise 4.4</span>Element, Class, and ID Selectors</a></li>
+            <li><a href="Lab04/Exercise05/index.html"><span>Exercise 4.5</span>Attribute Selectors</a></li>
+            <li><a href="Lab04/Exercise06/index.html"><span>Exercise 4.6</span>Pseudo Selectors and Lists</a></li>
+            <li><a href="Lab04/Exercise07/index.html"><span>Exercise 4.7</span>Contextual Selectors</a></li>
+          </ul>
+        </article>
+
+        <article class="exercise-group">
+          <div class="group-heading">
+            <span class="group-index">03</span>
+            <div>
+              <h3>Cascade, Box Model &amp; Background</h3>
+              <p>Exercise 4.8–4.10</p>
+            </div>
+          </div>
+          <ul class="exercise-list">
+            <li><a href="Lab04/Exercise08/index.html"><span>Exercise 4.8</span>CSS Cascade</a></li>
+            <li><a href="Lab04/Exercise09/index.html"><span>Exercise 4.9</span>Borders, Margins, and Padding</a></li>
+            <li><a href="Lab04/Exercise10/index.html"><span>Exercise 4.10</span>Background Style</a></li>
+          </ul>
+        </article>
+
+        <article class="exercise-group">
+          <div class="group-heading">
+            <span class="group-index">04</span>
+            <div>
+              <h3>Typography</h3>
+              <p>Exercise 4.11–4.13</p>
+            </div>
+          </div>
+          <ul class="exercise-list">
+            <li><a href="Lab04/Exercise11/index.html"><span>Exercise 4.11</span>CSS Font Sizes</a></li>
+            <li><a href="Lab04/Exercise12/index.html"><span>Exercise 4.12</span>CSS Fonts</a></li>
+            <li><a href="Lab04/Exercise13/index.html"><span>Exercise 4.13</span>CSS Paragraphs</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="kien-thuc" class="learning-section" aria-labelledby="learning-title">
+      <p class="eyebrow">TỔNG KẾT</p>
+      <h2 id="learning-title">Kiến thức và kỹ năng đã học</h2>
+      <p>
+        Qua Lab 04, em thực hành nhiều cách đưa CSS vào trang: viết trực tiếp
+        trên phần tử, đặt quy tắc trong tài liệu HTML và tách phần trình bày
+        thành tệp riêng. Em cũng làm quen với cách chọn phần tử theo tên thẻ,
+        class, id, thuộc tính, trạng thái tương tác và mối quan hệ giữa các
+        phần tử trong cấu trúc HTML.
+      </p>
+      <p>
+        Khi nhiều quy tắc cùng áp dụng, việc quan sát cascade, độ đặc hiệu và
+        thứ tự khai báo giúp em dự đoán chính xác kiểu hiển thị cuối cùng.
+        Những bài về Box Model làm rõ cách nội dung, padding, border và margin
+        ảnh hưởng đến kích thước cũng như khoảng cách. Em còn thử phối màu,
+        ảnh nền, vị trí nền và sprite, rồi áp dụng các đơn vị cỡ chữ, font,
+        căn lề, thụt dòng, khoảng cách dòng và hiệu ứng chữ để trình bày nội
+        dung mạch lạc hơn.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Lab 04 · CSS cơ bản <span aria-hidden="true">—</span> Trương Thị Trâm Anh</p>
+    </div>
+  </footer>
+</body>
+</html>
